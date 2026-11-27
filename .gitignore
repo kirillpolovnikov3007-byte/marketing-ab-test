@@ -1,0 +1,6 @@
+marketing_AB.csv
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
